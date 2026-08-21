@@ -16,6 +16,7 @@ Current as of v0.8.35.
 - [[Movement|Movement]]
 - [[Abilities & extras|Abilities-extras]]
 - [[Communication & music|Communication-music]]
+- [[The boxing ring|The-boxing-ring]]
 - [[Good to know|Good-to-know]]
 
 Latest download: https://github.com/forerunnergames/energy-shot/releases/latest
