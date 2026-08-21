@@ -1,6 +1,6 @@
 # Energy Shot wiki
 
-Current as of v0.8.43.
+Current as of v0.8.44.
 
 ## Pages
 
@@ -18,6 +18,7 @@ Current as of v0.8.43.
 - [[Communication & music|Communication-music]]
 - [[The boxing ring|The-boxing-ring]]
 - [[Headshots|Headshots]]
+- [[Darts|Darts]]
 - [[Good to know|Good-to-know]]
 - [[Rounds|Rounds]]
 
