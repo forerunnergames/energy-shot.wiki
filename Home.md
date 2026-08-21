@@ -1,6 +1,6 @@
 # Energy Shot wiki
 
-Current as of v0.8.35.
+Current as of v0.8.37.
 
 ## Pages
 
@@ -17,6 +17,7 @@ Current as of v0.8.35.
 - [[Abilities & extras|Abilities-extras]]
 - [[Communication & music|Communication-music]]
 - [[The boxing ring|The-boxing-ring]]
+- [[Headshots|Headshots]]
 - [[Good to know|Good-to-know]]
 
 Latest download: https://github.com/forerunnergames/energy-shot/releases/latest
