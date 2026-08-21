@@ -1,12 +1,12 @@
 # Bread
 
-**Key:** 7 or B
+**Key:** 0 or B
 
 Left-click to eat: a 3-second rooted ritual that heals you to full. One loaf per life - see below
 
 ## Eating bread
 
-Bread is slot 7 and you spawn carrying one loaf per life. **Left-click with it out to eat**, and then commit:
+Bread is on key 0 (or B) and you spawn carrying one loaf per life. **Left-click with it out to eat**, and then commit:
 
 - It takes **3 seconds**, drained on a reverse meter in the middle of your screen.
 - You must be **standing still** to start. Eating while walking, sliding, or in mid-air is refused with an error cue and a line above the meter. You *can* equip the loaf mid-slide or mid-jump - the ritual just waits until the slide ends and you land and stop.
