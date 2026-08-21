@@ -1,6 +1,6 @@
 # Energy Shot wiki
 
-Current as of v0.8.37.
+Current as of v0.8.38.
 
 ## Pages
 
@@ -19,6 +19,7 @@ Current as of v0.8.37.
 - [[The boxing ring|The-boxing-ring]]
 - [[Headshots|Headshots]]
 - [[Good to know|Good-to-know]]
+- [[Rounds|Rounds]]
 
 Latest download: https://github.com/forerunnergames/energy-shot/releases/latest
 
