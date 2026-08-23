@@ -1,6 +1,6 @@
 # Energy Shot wiki
 
-Current as of v0.8.104.
+Current as of v0.8.110.
 
 ## Pages
 
@@ -21,6 +21,7 @@ Current as of v0.8.104.
 - [[Darts|Darts]]
 - [[Settings|Settings]]
 - [[Fall damage|Fall-damage]]
+- [[Recoil|Recoil]]
 - [[Good to know|Good-to-know]]
 - [[Rounds|Rounds]]
 
