@@ -1,6 +1,6 @@
 # Energy Shot wiki
 
-Current as of v0.8.76.
+Current as of v0.8.104.
 
 ## Pages
 
@@ -19,6 +19,7 @@ Current as of v0.8.76.
 - [[The boxing ring|The-boxing-ring]]
 - [[Headshots|Headshots]]
 - [[Darts|Darts]]
+- [[Settings|Settings]]
 - [[Fall damage|Fall-damage]]
 - [[Good to know|Good-to-know]]
 - [[Rounds|Rounds]]
