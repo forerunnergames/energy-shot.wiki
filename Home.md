@@ -4,7 +4,7 @@ Current as of v0.8.123.
 
 ## Pages
 
-- [[Controls]] - EVERYTHING on one page
+- [[Controls]] - keyboard & mouse reference
 - [[Weapons]] - the index, one page per weapon:
   - [[Fists|Fists]]
   - [[Laser|Laser]]
