@@ -1,9 +1,10 @@
 # Energy Shot wiki
 
-Current as of v0.8.121.
+Current as of v0.8.123.
 
 ## Pages
 
+- [[Controls]] - EVERYTHING on one page
 - [[Weapons]] - the index, one page per weapon:
   - [[Fists|Fists]]
   - [[Laser|Laser]]
