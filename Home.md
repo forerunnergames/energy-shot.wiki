@@ -1,6 +1,6 @@
 # Energy Shot wiki
 
-Current as of v0.8.123.
+Current as of v0.8.124.
 
 ## Pages
 
